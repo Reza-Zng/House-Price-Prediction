@@ -36,6 +36,6 @@ An end-to-end Machine Learning project to predict residential property prices in
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone
+git clone [https://github.com/Reza-Zng/House-Price-Prediction.git]
 cd tehran-house-price-prediction
 pip install -r requirements.txt
